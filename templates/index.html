@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+
+<head>
+    <script src="https://unpkg.com/htmx.org"></script>
+</head>
+
+<body>
+
+<h2>PointClickCare Demo</h2>
+
+<p>
+    <a href="/login">Login to PCC</a>
+</p>
+
+<button
+    hx-get="/careteam"
+    hx-target="#result"
+    hx-swap="innerHTML">
+
+Load CareTeam
+
+</button>
+
+<div id="result"></div>
+
+</body>
+
+</html>

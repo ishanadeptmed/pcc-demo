@@ -1,0 +1,8 @@
+{
+    "client_id": "KjyJSwym7KABA3Oi54l5tjAUENGac5dT",
+    "client_secret": "CZA2kkgUnQir02Uf",
+    "redirect_uri": "http://localhost:8000/callback",
+    "scope": "launch/patient patient/*.read openid profile offline_access",
+    "base_url": "https://connect.pointclickcare.com",
+    "fhir_url": "https://connect.pointclickcare.com/fhir/R4"
+}
